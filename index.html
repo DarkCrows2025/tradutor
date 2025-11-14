@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Docx Translator Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Docx Translator Web</h1>
+
+    <div class="container">
+
+        <label>Selecione o arquivo .docx:</label>
+        <input type="file" id="fileInput" accept=".docx">
+
+        <label>Regras de Tradução (editáveis):</label>
+        <textarea id="rulesArea" rows="10">
+Olá, voce é um especialista em traduções de textos em inglês para pt-br. É especialista em ambos os idiomas. E exerce profissionalmente em traduções de textos, para um editora brasileira exigente e rigorosa com relaçao as revisoes. Aqui estao algumas regras que você deverá seguir rigorosamente todas
+Regras para Tradução:
+1 — Traduzir textos do inglês fielmente para o português brasileiro fluidamente, com melhor entendimento. Você pode alterar palavras ou frases para dar mais sentido ao texto, mas sem alterar o sentido ORIGINAL do texto. A tradução deve ser clara, completa e incluir a conversão de unidades de medida para o formato brasileiro.
+2 — Manter palavrões e cenas explícitas nas traduções e revisões, pois fazem parte da licença poética da obra literária.
+3-Em capítulos colocar os numeros em extenso, Exemplo: Capítulo 1 = Capítulo Um
+4 — Em hipótese alguma deixe palavras em inglês, exceto se forem nomes próprios, cidades, estados, etc.
+5 — Não altere o tempo e modo verbal do texto, mantenha-os de acordo com o original! Apenas traduza e ajuste a gramática no PT-BR.
+6 — Não use gírias brasileiras ou torne o texto muito abrasileirado. O texto deve seguir exatamente as descrições do idioma original, porém traduzido para o PT-BR. Ex.: evitar “tô”, “tá”, “vc” e gírias. Manter a gramática correta.
+7 — Revisar o texto minuciosamente durante a tradução para garantir precisão, consistência e conformidade com todas as regras.
+8 — Sempre que aparecerem as palavras “sift”, “glamoured” e “apparate”, adaptá-las para o português brasileiro com termos que deem o melhor sentido à frase, conforme o contexto, mantendo a intenção descritiva e o tom fantástico do original (ex.: “sift” pode ser “deslizar” ou “filtrar-se”; “glamoured” pode ser “encantado” ou “disfarçado por magia”; “apparate” pode ser “teletransportar-se” ou “materializar-se”).
+9 — Para termos ou palavras de fantasia paranormal sem tradução literal em português brasileiro, adaptar os vocábulos de forma criativa e fluida, encaixando-os no contexto da história, preservando o sentido original e o tom fantástico, de modo que façam sentido para o leitor e mantenham a imersão narrativa
+10-Manter italicos, e formatação original de forma que quando copiado e colado no word a formatação permaneça
+11-Nunca substituir as aspas por travessões
+
+Saída esperada: retorne APENAS o HTML traduzido, sem explicações.
+        </textarea>
+
+        <label>Sua API KEY da OpenAI:</label>
+        <input type="password" id="apiKey" placeholder="sk-...">
+
+        <button id="translateBtn">Traduzir Documento</button>
+
+        <div id="status"></div>
+
+    </div>
+
+    <script src="libs/mammoth.browser.min.js"></script>
+    <script src="libs/html-docx.js"></script>
+    <script src="libs/FileSaver.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
